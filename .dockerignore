@@ -1,0 +1,9 @@
+# Para Render.com
+# Usar Python 3.11 y Streamlit
+# SQLite se almacena en disco local
+
+# Ignorar la base de datos local y archivos temporales
+viajes.db
+__pycache__/
+*.pyc
+.env
